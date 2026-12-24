@@ -16,10 +16,10 @@ patches {
     about {
         name = "Zoom TV Patches"
         description = "Patches for Zoom for Home TV on Android TV."
-        source = "local"
+        source = "https://github.com/thekiefs/zoom-tv-patches"
         author = "thekiefs"
-        contact = "na"
-        website = "na"
+        contact = "https://github.com/thekiefs/zoom-tv-patches/issues"
+        website = "https://github.com/thekiefs/zoom-tv-patches"
         license = "GPLv3"
     }
 }

@@ -120,6 +120,9 @@ gradle-app.setting
 # Potentially copyrighted test APK
 *.apk
 
+# Local-only artifacts (original bundle, standalone test build, signing keys)
+/local/
+
 # Ignore vscode config
 .vscode/
 

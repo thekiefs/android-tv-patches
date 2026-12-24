@@ -3,6 +3,12 @@
 Standalone patch bundle for **Zoom for Home TV** (`us.zoom.tv`), built for use with Morphe Manager or
 Morphe Desktop. This project is independent and is not affiliated with Zoom or the Morphe project.
 
+Repository: <https://github.com/thekiefs/zoom-tv-patches>
+
+<a href="https://morphe.software/add-source?github=thekiefs/zoom-tv-patches">
+  <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
+</a>
+
 ## Patches
 
 | Patch | Default | Target | Summary |
