@@ -1,6 +1,17 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.1.0** (`main`) · **2 patches** across **1 app** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.2.0** (`main`) · **4 patches** across **2 apps** · back to [README](README.md)
+
+---
+
+## WhatsApp (Android TV) (com.whatsapp)
+
+**Supported versions:** `experimental 2.27.1.71`
+
+| Patch | Details |
+|---|---|
+| **Enable USB camera in video calls** | Forces WhatsApp video calls to use Camera2 and report camera hardware support so an external USB camera works on Android TV. Requires the CAMERA permission; pinned to WhatsApp 2.27.1.71. |
+| **Show WhatsApp banner on Android TV** | Adds a WhatsApp logo TV banner (320x180) so the Android TV home screen tile is not blank. |
 
 ---
 

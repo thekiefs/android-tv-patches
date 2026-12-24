@@ -1,3 +1,9 @@
+## [1.2.0](https://github.com/thekiefs/android-tv-patches/compare/v1.1.0...v1.2.0) (2026-12-24)
+
+### ✨ New Features
+
+* add WhatsApp camera and TV banner patches ([5a380d3](https://github.com/thekiefs/android-tv-patches/commit/5a380d3983791b8578f52e95940625bc8741b266))
+
 ## [1.1.0](https://github.com/thekiefs/android-tv-patches/compare/v1.0.0...v1.1.0) (2026-12-24)
 
 ### ✨ New Features
