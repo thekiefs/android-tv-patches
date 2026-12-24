@@ -1,4 +1,4 @@
-package dev.androidtv.patches.shared
+package dev.androidtv.patches.zoom.shared
 
 import app.morphe.patcher.patch.ApkFileType
 import app.morphe.patcher.patch.AppTarget
@@ -13,7 +13,7 @@ object Constants {
      * Both the DEX and native patches are verified against this exact build. The native patch also
      * pins the SHA-256 of `libzLoader.so` so it refuses other builds.
      */
-    val ZOOM_TV = Compatibility(
+    val COMPATIBILITY = Compatibility(
         name = "Zoom for Home TV",
         packageName = "us.zoom.tv",
         apkFileType = ApkFileType.APKS,

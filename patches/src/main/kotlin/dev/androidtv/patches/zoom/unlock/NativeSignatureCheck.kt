@@ -1,4 +1,4 @@
-package dev.androidtv.patches.unlock
+package dev.androidtv.patches.zoom.unlock
 
 import app.morphe.patcher.patch.PatchException
 import app.morphe.patcher.patch.listApkEntries

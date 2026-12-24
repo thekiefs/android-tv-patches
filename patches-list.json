@@ -3,6 +3,38 @@
   "version": "1.1.0",
   "patches": [
     {
+      "name": "Enable USB camera in video calls",
+      "description": "Forces WhatsApp video calls to use Camera2 and report camera hardware support so an external USB camera works on Android TV. Requires the CAMERA permission; pinned to WhatsApp 2.27.1.71.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.whatsapp",
+          "name": "WhatsApp",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#25D366",
+          "signatures": null,
+          "formFactor": "TV",
+          "targets": [
+            {
+              "version": "2.27.1.71",
+              "versionCodes": {
+                "ARM64_V8A": 270107149,
+                "ARMEABI_V7A": 270107149,
+                "X86_64": 270107149,
+                "X86": 270107149
+              },
+              "isExperimental": true,
+              "minSdk": 23,
+              "description": "Universal APK (arm64-v8a on the test SHIELD) run on Android TV with a USB camera."
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Hide UN-certified label",
       "description": "Hides the \"UN-certified\" device status label on the main screen and in meetings.",
       "default": true,
@@ -28,6 +60,38 @@
               "isExperimental": false,
               "minSdk": 23,
               "description": "Android TV build (armeabi-v7a) distributed as an .apks split bundle."
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Show WhatsApp banner on Android TV",
+      "description": "Adds a WhatsApp logo TV banner (320x180) so the Android TV home screen tile is not blank.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.whatsapp",
+          "name": "WhatsApp",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#25D366",
+          "signatures": null,
+          "formFactor": "TV",
+          "targets": [
+            {
+              "version": "2.27.1.71",
+              "versionCodes": {
+                "ARM64_V8A": 270107149,
+                "ARMEABI_V7A": 270107149,
+                "X86_64": 270107149,
+                "X86": 270107149
+              },
+              "isExperimental": true,
+              "minSdk": 23,
+              "description": "Universal APK (arm64-v8a on the test SHIELD) run on Android TV with a USB camera."
             }
           ]
         }

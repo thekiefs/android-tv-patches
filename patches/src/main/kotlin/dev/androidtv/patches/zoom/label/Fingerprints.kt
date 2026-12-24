@@ -1,4 +1,4 @@
-package dev.androidtv.patches.label
+package dev.androidtv.patches.zoom.label
 
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.methodCall

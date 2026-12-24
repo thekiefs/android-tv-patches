@@ -1,12 +1,12 @@
-package dev.androidtv.patches.unlock
+package dev.androidtv.patches.zoom.unlock
 
 import app.morphe.patcher.extensions.InstructionExtensions.replaceInstruction
 import app.morphe.patcher.patch.patch
 import com.android.tools.smali.dexlib2.iface.instruction.OneRegisterInstruction
-import dev.androidtv.patches.shared.Constants
+import dev.androidtv.patches.zoom.shared.Constants
 
 /**
- * Patch #1: Unlock on all devices (crash fix).
+ * Unlock on all devices (crash fix).
  *
  * Runs Zoom for Home TV on Android TV devices that Zoom has not certified, and keeps the re-signed
  * app alive after startup. Two independent changes are required:
@@ -18,7 +18,7 @@ import dev.androidtv.patches.shared.Constants
  *    Zoom's.
  *
  * The patch is intentionally limited to Zoom for Home TV 6.7.0.9021 (version code 269). See
- * `docs/patches/01-unlock-on-all-devices.md` for the root cause analysis and verification notes.
+ * `docs/patches/zoom/unlock-on-all-devices.md` for the root cause analysis and verification notes.
  */
 @Suppress("unused")
 val unlockOnAllDevicesPatch = patch(
@@ -26,7 +26,7 @@ val unlockOnAllDevicesPatch = patch(
     description = "Runs Zoom for Home TV on any Android TV device and fixes the silent startup crash after re-signing.",
     default = true,
 ) {
-    compatibleWith(Constants.ZOOM_TV)
+    compatibleWith(Constants.COMPATIBILITY)
 
     execute {
         val method = LauncherOnResumeFingerprint.method

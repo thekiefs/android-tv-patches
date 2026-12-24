@@ -1,4 +1,4 @@
-package dev.androidtv.patches.unlock
+package dev.androidtv.patches.zoom.unlock
 
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.InstructionLocation.MatchAfterImmediately

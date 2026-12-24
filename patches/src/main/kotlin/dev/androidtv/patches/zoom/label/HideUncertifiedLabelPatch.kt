@@ -1,11 +1,11 @@
-package dev.androidtv.patches.label
+package dev.androidtv.patches.zoom.label
 
 import app.morphe.patcher.patch.patch
 import app.morphe.patcher.util.returnEarly
-import dev.androidtv.patches.shared.Constants
+import dev.androidtv.patches.zoom.shared.Constants
 
 /**
- * Patch #2: Hide the "UN-certified" label.
+ * Hide the "UN-certified" label.
  *
  * Zoom shows a device status label ("UN-certified", "Beta", or "Test") on the main screen and in
  * meetings. Its visibility is controlled by `us.zoom.bizcommon.utils.i.o()`, which returns `true`
@@ -14,7 +14,7 @@ import dev.androidtv.patches.shared.Constants
  * whitelist or any other device detection logic.
  *
  * The patch is intentionally limited to Zoom for Home TV 6.7.0.9021 (version code 269). See
- * `docs/patches/02-hide-uncertified-label.md` for details.
+ * `docs/patches/zoom/hide-uncertified-label.md` for details.
  */
 @Suppress("unused")
 val hideUncertifiedLabelPatch = patch(
@@ -22,7 +22,7 @@ val hideUncertifiedLabelPatch = patch(
     description = "Hides the \"UN-certified\" device status label on the main screen and in meetings.",
     default = true,
 ) {
-    compatibleWith(Constants.ZOOM_TV)
+    compatibleWith(Constants.COMPATIBILITY)
 
     execute {
         DeviceStatusLabelVisibilityFingerprint.method.returnEarly(false)

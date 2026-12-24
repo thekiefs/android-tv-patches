@@ -135,3 +135,9 @@ node_modules/
 # Ignore IDEA files
 .idea/
 local.properties
+
+# Reverse-engineering notes stay local
+/docs/
+
+# macOS metadata
+.DS_Store
