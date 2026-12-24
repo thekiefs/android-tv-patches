@@ -19,8 +19,17 @@ Patch #1 combines two changes that are both required on a re-signed build:
 See [docs/patches/01-unlock-on-all-devices.md](docs/patches/01-unlock-on-all-devices.md) for the root
 cause analysis, exact byte changes, and verification results.
 
-Camera detection (for example, a USB Logitech BRIO on Android TV) is separate follow-up work and is not
-included in Patch #1.
+### USB cameras
+
+No camera-specific patch is needed or included. The working build differs from the original app only
+in the Patch #1 DEX and native changes; with those applied, Zoom's Test meeting opened a USB Logitech
+BRIO through Android's standard Camera2 path (camera ID 0) and showed live video.
+
+If a UVC camera is not detected, check `adb shell dumpsys media.camera` first. A USB-host camera app
+that claimed the camera's UVC/audio interfaces can leave them unbound after it is uninstalled; on the
+test SHIELD this left Android reporting 0 cameras until the camera was physically unplugged and
+replugged, which rebound `uvcvideo` and `snd-usb-audio`. A patch cannot rebind kernel drivers without
+root, and this is device state rather than Zoom behaviour.
 
 ## Building
 

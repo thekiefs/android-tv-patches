@@ -76,8 +76,10 @@ not contain the `armeabi-v7a` split library (for example, a bare `base.apk`).
   `Debug.isDebuggerConnected()` / `/proc/<pid>/status` (`TracerPid`) and kills the process with
   `SIGKILL` if a debugger is attached. Do not attach a debugger to this build.
 - Other checks in `LauncherActivity.onResume()` and elsewhere in the app.
-- Camera detection/enumeration. A USB camera such as the Logitech BRIO is separate follow-up work
-  and is not part of Patch #1.
+- Camera detection/enumeration. No camera-specific code is changed; UVC cameras are handled by
+  Android's Camera2 stack once Android exposes them. On the test SHIELD, Zoom's Test meeting opened
+  Camera 0 and displayed live Logitech BRIO video with only the two Patch #1 changes applied (the
+  camera had to be unplugged and replugged first to restore the kernel's UVC driver binding).
 
 ## Verification
 
@@ -109,10 +111,11 @@ Performed on 2026-12-24:
 
 4. **On-device reference test.** A separately built, signed split bundle containing the same two
    changes was installed over the existing app on an NVIDIA SHIELD (Android 11) with app data and
-   permissions preserved, and it launched to the main screen without a crash. That validates the
-   two changes themselves. The `.mpp` output was verified with the harness above but not installed
-   on-device, since Morphe outputs an unsigned merged APK that would need signing and an update
-   install.
+   permissions preserved, and it launched to the main screen without a crash. After the USB BRIO was
+   replugged, Zoom's Test meeting opened Camera 0 through Camera2 and displayed live video. That
+   validates the two changes themselves. The `.mpp` output was verified with the harness above but
+   not installed on-device, since Morphe outputs an unsigned merged APK that would need signing and
+   an update install.
 
 ## Notes for use
 
