@@ -3,6 +3,38 @@
   "version": "1.0.0",
   "patches": [
     {
+      "name": "Hide UN-certified label",
+      "description": "Hides the \"UN-certified\" device status label on the main screen and in meetings.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "us.zoom.tv",
+          "name": "Zoom for Home TV",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#2D8CFF",
+          "signatures": null,
+          "formFactor": "TV",
+          "targets": [
+            {
+              "version": "6.7.0.9021",
+              "versionCodes": {
+                "ARM64_V8A": 269,
+                "ARMEABI_V7A": 269,
+                "X86_64": 269,
+                "X86": 269
+              },
+              "isExperimental": false,
+              "minSdk": 23,
+              "description": "Android TV build (armeabi-v7a) distributed as an .apks split bundle."
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Unlock on all devices (crash fix)",
       "description": "Runs Zoom for Home TV on any Android TV device and fixes the silent startup crash after re-signing.",
       "default": true,

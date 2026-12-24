@@ -80,6 +80,7 @@ not contain the `armeabi-v7a` split library (for example, a bare `base.apk`).
   Android's Camera2 stack once Android exposes them. On the test SHIELD, Zoom's Test meeting opened
   Camera 0 and displayed live Logitech BRIO video with only the two Patch #1 changes applied (the
   camera had to be unplugged and replugged first to restore the kernel's UVC driver binding).
+- The `UN-certified` status label. It is cosmetic and hidden by Patch #2.
 
 ## Verification
 
