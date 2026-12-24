@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-24T18:28:39",
-  "description": "## [1.1.0](https://github.com/thekiefs/android-tv-patches/compare/v1.0.0...v1.1.0) (2026-12-24)\n\n### ✨ New Features\n\n* rename project to Android TV Patches ([96edead](https://github.com/thekiefs/android-tv-patches/commit/96edeadeb66d109aa248f409533075c7fa9f68fa))",
-  "download_url": "https://github.com/thekiefs/android-tv-patches/releases/download/v1.1.0/patches-1.1.0.mpp",
+  "created_at": "2026-12-24T23:00:54",
+  "description": "## [1.2.0](https://github.com/thekiefs/android-tv-patches/compare/v1.1.0...v1.2.0) (2026-12-24)\n\n### ✨ New Features\n\n* add WhatsApp camera and TV banner patches ([5a380d3](https://github.com/thekiefs/android-tv-patches/commit/5a380d3983791b8578f52e95940625bc8741b266))",
+  "download_url": "https://github.com/thekiefs/android-tv-patches/releases/download/v1.2.0/patches-1.2.0.mpp",
   "signature_download_url": "",
-  "version": "1.1.0"
+  "version": "1.2.0"
 }
