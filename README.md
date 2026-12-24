@@ -1,11 +1,12 @@
-# Zoom TV Patches
+# Android TV Patches
 
-Standalone patch bundle for **Zoom for Home TV** (`us.zoom.tv`), built for use with Morphe Manager or
-Morphe Desktop. This project is independent and is not affiliated with Zoom or the Morphe project.
+Patch bundle for Android TV apps, built for use with Morphe Manager or Morphe Desktop. The first
+supported app is **Zoom for Home TV** (`us.zoom.tv`). This project is independent and is not
+affiliated with Zoom or the Morphe project.
 
-Repository: <https://github.com/thekiefs/zoom-tv-patches>
+Repository: <https://github.com/thekiefs/android-tv-patches>
 
-<a href="https://morphe.software/add-source?github=thekiefs/zoom-tv-patches">
+<a href="https://morphe.software/add-source?github=thekiefs/android-tv-patches">
   <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
 </a>
 

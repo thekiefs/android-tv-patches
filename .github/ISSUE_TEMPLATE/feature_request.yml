@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        # Zoom TV Patches feature request
+        # Android TV Patches feature request
 
         Before creating a new feature request, please keep the following in mind:
 

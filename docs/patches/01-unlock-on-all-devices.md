@@ -6,7 +6,7 @@
 - Version: `6.7.0.9021` (versionCode `269`), minSdk 23
 - Input: the `.apks` split bundle (`armeabi-v7a` native split)
 - Default: enabled
-- Source: `patches/src/main/kotlin/dev/zoomtv/patches/unlock/`
+- Source: `patches/src/main/kotlin/dev/androidtv/patches/unlock/`
 
 ## Problem
 

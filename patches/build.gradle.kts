@@ -10,16 +10,16 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "dev.zoomtv.patches"
+group = "dev.androidtv.patches"
 
 patches {
     about {
-        name = "Zoom TV Patches"
-        description = "Patches for Zoom for Home TV on Android TV."
-        source = "https://github.com/thekiefs/zoom-tv-patches"
+        name = "Android TV Patches"
+        description = "Patches for Android TV apps."
+        source = "https://github.com/thekiefs/android-tv-patches"
         author = "thekiefs"
-        contact = "https://github.com/thekiefs/zoom-tv-patches/issues"
-        website = "https://github.com/thekiefs/zoom-tv-patches"
+        contact = "https://github.com/thekiefs/android-tv-patches/issues"
+        website = "https://github.com/thekiefs/android-tv-patches"
         license = "GPLv3"
     }
 }

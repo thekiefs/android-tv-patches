@@ -1,1 +1,1 @@
-// Root build configuration for zoom-tv-patches.
+// Root build configuration for android-tv-patches.

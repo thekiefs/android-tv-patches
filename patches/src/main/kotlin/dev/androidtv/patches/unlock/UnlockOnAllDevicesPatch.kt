@@ -1,9 +1,9 @@
-package dev.zoomtv.patches.unlock
+package dev.androidtv.patches.unlock
 
 import app.morphe.patcher.extensions.InstructionExtensions.replaceInstruction
 import app.morphe.patcher.patch.patch
 import com.android.tools.smali.dexlib2.iface.instruction.OneRegisterInstruction
-import dev.zoomtv.patches.shared.Constants
+import dev.androidtv.patches.shared.Constants
 
 /**
  * Patch #1: Unlock on all devices (crash fix).

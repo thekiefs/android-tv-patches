@@ -1,4 +1,4 @@
-rootProject.name = "zoom-tv-patches"
+rootProject.name = "android-tv-patches"
 
 pluginManagement {
     repositories {

@@ -1,8 +1,8 @@
-package dev.zoomtv.patches.label
+package dev.androidtv.patches.label
 
 import app.morphe.patcher.patch.patch
 import app.morphe.patcher.util.returnEarly
-import dev.zoomtv.patches.shared.Constants
+import dev.androidtv.patches.shared.Constants
 
 /**
  * Patch #2: Hide the "UN-certified" label.

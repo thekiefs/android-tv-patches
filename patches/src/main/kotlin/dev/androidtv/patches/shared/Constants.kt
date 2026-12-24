@@ -1,4 +1,4 @@
-package dev.zoomtv.patches.shared
+package dev.androidtv.patches.shared
 
 import app.morphe.patcher.patch.ApkFileType
 import app.morphe.patcher.patch.AppTarget
