@@ -1,3 +1,9 @@
+## [1.1.0](https://github.com/thekiefs/android-tv-patches/compare/v1.0.0...v1.1.0) (2026-12-24)
+
+### ✨ New Features
+
+* rename project to Android TV Patches ([96edead](https://github.com/thekiefs/android-tv-patches/commit/96edeadeb66d109aa248f409533075c7fa9f68fa))
+
 ## 1.0.0 (2026-12-24)
 
 ### ✨ New Features
