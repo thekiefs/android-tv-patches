@@ -68,7 +68,7 @@
     },
     {
       "name": "Show WhatsApp banner on Android TV",
-      "description": "Adds a WhatsApp logo TV banner (320x180) so the Android TV home screen tile is not blank.",
+      "description": "Adds a WhatsApp logo TV banner and Android TV launcher entry so WhatsApp appears on the Android TV home screen with its banner.",
       "default": true,
       "category": null,
       "compatiblePackages": [

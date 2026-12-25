@@ -16,7 +16,7 @@ Repository: <https://github.com/thekiefs/android-tv-patches>
 | App | Patches | Target | What it fixes |
 |---|---|---|---|
 | **Zoom for Home TV** (`us.zoom.tv`) | Unlock on all devices (crash fix)<br>Hide UN-certified label | `6.7.0.9021` (versionCode `269`), `.apks` (`armeabi-v7a`) | Runs on uncertified Android TV devices and stops the silent startup crash after re-signing; hides the "UN-certified" status label on the home screen and in meetings. |
-| **WhatsApp** (`com.whatsapp`) | Enable USB camera in video calls<br>Show WhatsApp banner on Android TV | `2.27.1.71` (versionCode `270107149`), `.apk` (`arm64-v8a` on the test SHIELD) | Uses an external USB camera in video calls through Camera2 and adds a WhatsApp logo banner so the Android TV home-screen tile is not blank. Target is marked experimental until the banner is verified on-device. |
+| **WhatsApp** (`com.whatsapp`) | Enable USB camera in video calls<br>Show WhatsApp banner on Android TV | `2.27.1.71` (versionCode `270107149`), `.apk` (`arm64-v8a` on the test SHIELD) | Uses an external USB camera in video calls through Camera2 and adds a WhatsApp logo banner plus an Android TV launcher entry so the app appears on the Android TV home screen with its banner. Target is marked experimental until the TV launcher/banner is verified on-device. |
 
 ### Notes
 
