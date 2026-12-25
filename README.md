@@ -16,7 +16,7 @@ Repository: <https://github.com/thekiefs/android-tv-patches>
 | App | Patches | Target | What it fixes |
 |---|---|---|---|
 | **Zoom for Home TV** (`us.zoom.tv`) | Unlock on all devices (crash fix)<br>Hide UN-certified label | `6.7.0.9021` (versionCode `269`), `.apks` (`armeabi-v7a`) | Runs on uncertified Android TV devices and stops the silent startup crash after re-signing; hides the "UN-certified" status label on the home screen and in meetings. |
-| **WhatsApp** (`com.whatsapp`) | Enable USB camera in video calls<br>Show WhatsApp banner on Android TV | `2.27.1.71` (versionCode `270107149`), `.apk` (`arm64-v8a` on the test SHIELD) | Uses an external USB camera in video calls through Camera2 and adds a WhatsApp logo banner plus an Android TV launcher entry so the app appears on the Android TV home screen with its banner. Target is marked experimental until the TV launcher/banner is verified on-device. |
+| **WhatsApp** (`com.whatsapp`) | Enable USB camera in video calls<br>Show WhatsApp banner on Android TV<br>Show button focus on contact actions<br>Use landscape in calls | `2.27.1.71` (versionCode `270107149`), `.apk` (`arm64-v8a` on the test SHIELD) | Uses an external USB camera in video calls through Camera2, adds a WhatsApp logo banner plus an Android TV launcher entry so the app appears on the Android TV home screen with its banner, adds a D-pad focus highlight to the contact screen action tiles, and keeps the call screen in landscape so calls fill the TV width. Target is marked experimental until the TV launcher/banner is verified on-device. |
 
 ### Notes
 
@@ -51,7 +51,8 @@ tested on an NVIDIA SHIELD:
 - **Zoom for Home TV 6.7.0.9021:** launches on an uncertified SHIELD without the startup kill, the
   `UN-certified` label is hidden, and the Logitech BRIO camera preview works.
 - **WhatsApp 2.27.1.71:** the USB camera patch is verified on-device (video calls open the Logitech
-  BRIO with live preview). The TV banner patch adds a 320x180 WhatsApp logo drawable and sets
+  BRIO with live preview), and the contact-screen focus highlight and landscape call patches are
+  verified on-device. The TV banner patch adds a 320x180 WhatsApp logo drawable and sets
   `android:banner` on the application; its on-device visual check is pending.
 
 ## License
