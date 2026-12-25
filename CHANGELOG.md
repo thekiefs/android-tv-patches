@@ -1,3 +1,9 @@
+## [1.3.0](https://github.com/thekiefs/android-tv-patches/compare/v1.2.1...v1.3.0) (2026-12-25)
+
+### ✨ New Features
+
+* add WhatsApp contact focus and landscape call patches ([3804d13](https://github.com/thekiefs/android-tv-patches/commit/3804d1327964ffc0476fa1a3c8b5aa7c79b290ac))
+
 ## [1.2.1](https://github.com/thekiefs/android-tv-patches/compare/v1.2.0...v1.2.1) (2026-12-25)
 
 ### 🐛 Bug Fixes
