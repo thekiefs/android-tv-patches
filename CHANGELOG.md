@@ -1,3 +1,9 @@
+## [1.2.1](https://github.com/thekiefs/android-tv-patches/compare/v1.2.0...v1.2.1) (2026-12-25)
+
+### 🐛 Bug Fixes
+
+* add Android TV launcher entry for WhatsApp ([38d531e](https://github.com/thekiefs/android-tv-patches/commit/38d531ecd7b2cab4739a0720ba8860ae580b82cf))
+
 ## [1.2.0](https://github.com/thekiefs/android-tv-patches/compare/v1.1.0...v1.2.0) (2026-12-24)
 
 ### ✨ New Features
